@@ -7,7 +7,7 @@ The **Activity Connector** is a Spring Boot application that interacts with the 
 
 ## Endpoints
 
-### 1. **Fetch Repositories and Commits**
+### 1. **Fetch Repositories and  Commits**
 - **URL**: `/activity-connector/v1/github`
 - **Method**: `GET`
 - **Description**: Fetches repositories and their associated commits for a given GitHub user.
